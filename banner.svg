@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="@mpineda-bcl: cloud, datos e IA">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#04120a"/>
+      <stop offset="1" stop-color="#0b2a17"/>
+    </linearGradient>
+    <linearGradient id="fg" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4ade80"/>
+      <stop offset="1" stop-color="#16a34a"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#22c55e" stroke-opacity="0.07"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="298" rx="15" fill="none" stroke="#22c55e" stroke-opacity="0.35"/>
+  <g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+    <circle cx="40" cy="38" r="6" fill="#22c55e" fill-opacity="0.9"/>
+    <circle cx="62" cy="38" r="6" fill="#4ade80" fill-opacity="0.6"/>
+    <circle cx="84" cy="38" r="6" fill="#86efac" fill-opacity="0.4"/>
+    <text x="70" y="140" font-size="64" font-weight="700" fill="url(#fg)">&gt; mpineda-bcl<tspan fill="#86efac">_</tspan></text>
+    <text x="72" y="195" font-size="24" fill="#bbf7d0">cloud · datos · IA · código</text>
+    <text x="72" y="238" font-size="18" fill="#4ade80" fill-opacity="0.75">AWS  |  Azure  |  Google Cloud  |  SQL / NoSQL  |  LLMs</text>
+  </g>
+  <g fill="none" stroke="#22c55e" stroke-opacity="0.5" stroke-width="2">
+    <path d="M900 70h80v50h80v50h80"/>
+    <path d="M940 230h60v-40h70"/>
+  </g>
+  <g fill="#4ade80">
+    <circle cx="900" cy="70" r="6"/><circle cx="980" cy="120" r="6"/><circle cx="1060" cy="170" r="6"/>
+    <circle cx="1140" cy="170" r="6"/><circle cx="940" cy="230" r="6"/><circle cx="1070" cy="190" r="6"/>
+  </g>
+</svg>
